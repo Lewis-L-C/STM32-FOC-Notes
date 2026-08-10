@@ -1,0 +1,23 @@
+# ===== Keil5 / uVision 用户界面文件 =====
+*.uvguix.*
+*.uvgui.*
+
+# ===== 编译输出目录 =====
+Objects/
+Listings/
+DebugConfig/
+
+# ===== 编译产物 =====
+*.o
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.crf
+*.d
+*.dep
+*.bak
+
+# ===== 保留文件说明 =====
+# Source 代码 (*.c / *.h) 与 Keil 工程文件 (*.uvprojx / *.uvoptx / *.uvmpw) 一律保留
